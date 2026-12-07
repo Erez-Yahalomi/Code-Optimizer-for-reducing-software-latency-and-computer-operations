@@ -1,10 +1,10 @@
-# Optimizer **a claude code skill and prompt for Reducing latency and Computer Operations.**
+# Optimizer - a claude code skill and prompt for Reducing latency and Computer Operations.
 
 
-**Developed by Erez Yahalomi **
+Developed by Erez Yahalomi 
 
 
-The `optimizer` makes changes only in the software code,** cut latency and computational operations w**ithout changing the software features and frontend.                                                     **For cloud dependent software it can save cloud costs. For AI software it can save tokens. **
+The `optimizer` makes changes only in the software code, **cut latency and computational operations** without changing the software features and frontend.                                                     For cloud dependent software it can save cloud costs. For AI software it can save tokens. 
 
 It works with any language and any layer: kernel, CPU, GPU, algorithms, frontend, backend, APIs, databases, I/O, concurrency, OS use and Machine learning inference.
 
@@ -39,12 +39,11 @@ The entire folder – optimize, can be downloaded from this GitHub repository in
 
 1. **Setup.** 
 
-- Claude code Optimizer checks which tools are installed. It asks before installing anything. Then it runs the tests (including test it built) once on the unchanged code. It asks you a short list of questions. If you leave a question blank, it uses a default. You can confirm the result in OPTIMIZATION\_ENV.md before any code changes.
+- Claude code Optimizer checks which tools are installed. It asks before installing anything. Then it runs the tests (including test it built) once on the unchanged code. It asks you a short list of questions. If you leave a question blank, it uses a default. You can confirm the result in optimization_env.md before any code changes.
 
 - It asked the user to choose if the code optimization will be built in git or not.  Choosing git will give one optimization per commit, so the user can review the changes in the code or undo each one on its own. If you don't allow git the optimized code is in the optimized folder. The baseline code is placed in a new folder next to it.
 
-
-**      2. Run**
+2. **Run.** 
 
   - **Baseline:** it measures the workloads that cover about 80% of the time. It runs the baseline twice to find the noise level.
 
