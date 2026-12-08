@@ -4,14 +4,14 @@
 Developed by Erez Yahalomi 
 
 
-The `optimizer` makes changes only in the software code, **cut latency and computational operations** without changing the software features and frontend.                                                     For cloud dependent software it can save cloud costs. For AI software it can save tokens. 
+The `optimizer` makes changes only in the software code, **cut latency and computational operations** without changing the software features and frontend.                                                     For cloud dependent software it can save cloud costs. For AI software **it can save tokens**. 
 
 It works with any language and any layer: kernel, CPU, GPU, algorithms, frontend, backend, APIs, databases, I/O, concurrency, OS use and Machine learning inference.
 
 ## Requirements:
 
-Claude code, the optimizer works with claude code.
-
+Claude code, the optimizer works with claude code,  which required only during the optimization process.
+The optimized software doesn't use claude code. Unless it is a feature of the initial software version.
 ## Install and Excecute
 
 Option 1: For use in any of your projects,
