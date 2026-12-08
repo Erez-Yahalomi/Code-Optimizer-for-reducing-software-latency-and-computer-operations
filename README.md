@@ -10,8 +10,7 @@ It works with any language and any layer: kernel, CPU, GPU, algorithms, frontend
 
 ## Requirements:
 
-Claude code, the optimizer works with claude code,  which required only during the optimization process.
-The optimized software doesn't use claude code. Unless it is a feature of the initial software version.
+Claude code, the optimizer works with claude code, it is recommended to use one of the best version available to the user. Claude code required only during the optimization process. The optimized software doesn't use claude code. Unless it is a feature of the initial software version.
 ## Install and Excecute
 
 Option 1: For use in any of your projects,
