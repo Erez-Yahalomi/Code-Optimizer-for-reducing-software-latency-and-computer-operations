@@ -6,7 +6,7 @@ Developed by Erez Yahalomi
 
 The `optimizer` makes changes only in the software code, **cut latency and computational operations** without changing the software features and frontend.                                                     For cloud dependent software it can save cloud costs. For AI software **it can save tokens**. 
 
-It works with any language and any layer: kernel, CPU, GPU, algorithms, frontend, backend, APIs, databases, I/O, concurrency, OS use and Machine learning inference.
+It works with any language and any layer: kernel, CPU, GPU, algorithms, frontend, backend, APIs, databases, I/O, concurrency, OS,       Data centers and Machine learning inference.
 
 ## Requirements:
 
@@ -23,7 +23,7 @@ C. To run it write in claude code desktop: `/optimize`
 
 Option 2: For use in a single project.
 
-a. Put the folder optimize that contain the files 1. prompt.md 2. SKILL.md inside the folder that contains the software you want to optimize.
+a. Put the folder optimize, that contain the files 1. prompt.md 2. SKILL.md inside the folder that contains the software you want to optimize.
 
 b. Set claude code environment to the folder contains the software you want to optimize. The optimizer will optimize the files in this folder.
 
@@ -38,9 +38,9 @@ The entire folder – optimize, can be downloaded from this GitHub repository in
 
 1. **Setup.** 
 
-- Claude code Optimizer checks which tools are installed. It asks before installing anything. Then it runs the tests (including test it built) once on the unchanged code. It asks you a short list of questions. If you leave a question blank, it uses a default. You can confirm the result in optimization_env.md before any code changes.
+- Claude code Optimizer checks which tools are installed. It asks before installing anything. Then it runs the tests (including test it built) once on the unchanged code. It asks you a short list of questions, **you can write there which parts of the software need to be optimized** for latency or number of operations and the optimizer make them high priority for optimization. If you leave a question blank, it uses a default. You can confirm the result in optimization_env.md before any code changes.
 
-- It asked the user to choose if the code optimization will be built in git or not.  Choosing git will give one optimization per commit, so the user can review the changes in the code or undo each one on its own. If you don't allow git the optimized code is in the optimized folder. The baseline code is placed in a new folder next to it.
+- It asked the user to choose if the code optimization will be built in git or not.  Choosing git will give one optimization per commit, so the user can review the changes in the code or undo each one on its own. If you don't allow git the optimized code will be in the folder. The baseline code is placed in a new folder next to it.
 
 2. **Run.** 
 
@@ -60,7 +60,7 @@ The entire folder – optimize, can be downloaded from this GitHub repository in
 
 ## Safety
 
-Use this optimizer only on a **copy **of your software, never on the original or on a live production system. Run the agent in an isolated environment.
+Use this optimizer only on a copy of your software, never on the original or on a live production system. Run claude code in an isolated environment.
 
 
 פותח על ידי ארז-יהלומי
